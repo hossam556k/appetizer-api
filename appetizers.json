@@ -1,0 +1,154 @@
+{
+  "request": [
+    {
+      "id": 1,
+      "name": "Classic Burger",
+      "description": "Juicy beef burger with lettuce and tomato.",
+      "price": 8.99,
+      "imageURL": "https://picsum.photos/300/200?random=1",
+      "calories": 650,
+      "protein": 35,
+      "carbs": 45
+    },
+    {
+      "id": 2,
+      "name": "Chicken Wings",
+      "description": "Crispy chicken wings with spicy sauce.",
+      "price": 6.99,
+      "imageURL": "https://picsum.photos/300/200?random=2",
+      "calories": 520,
+      "protein": 28,
+      "carbs": 15
+    },
+    {
+      "id": 3,
+      "name": "Caesar Salad",
+      "description": "Fresh romaine lettuce with parmesan.",
+      "price": 5.49,
+      "imageURL": "https://picsum.photos/300/200?random=3",
+      "calories": 280,
+      "protein": 12,
+      "carbs": 18
+    },
+    {
+      "id": 4,
+      "name": "Pepperoni Pizza",
+      "description": "Pizza with pepperoni and cheese.",
+      "price": 12.99,
+      "imageURL": "https://picsum.photos/300/200?random=4",
+      "calories": 890,
+      "protein": 42,
+      "carbs": 85
+    },
+    {
+      "id": 5,
+      "name": "Chocolate Cake",
+      "description": "Rich chocolate cake.",
+      "price": 4.99,
+      "imageURL": "https://picsum.photos/300/200?random=5",
+      "calories": 450,
+      "protein": 6,
+      "carbs": 58
+    },
+    {
+      "id": 6,
+      "name": "Grilled Salmon",
+      "description": "Fresh salmon grilled perfectly.",
+      "price": 14.99,
+      "imageURL": "https://picsum.photos/300/200?random=6",
+      "calories": 420,
+      "protein": 40,
+      "carbs": 5
+    },
+    {
+      "id": 7,
+      "name": "Pasta Alfredo",
+      "description": "Creamy Alfredo pasta.",
+      "price": 10.99,
+      "imageURL": "https://picsum.photos/300/200?random=7",
+      "calories": 700,
+      "protein": 20,
+      "carbs": 75
+    },
+    {
+      "id": 8,
+      "name": "Club Sandwich",
+      "description": "Triple layer sandwich.",
+      "price": 7.99,
+      "imageURL": "https://picsum.photos/300/200?random=8",
+      "calories": 550,
+      "protein": 30,
+      "carbs": 40
+    },
+    {
+      "id": 9,
+      "name": "French Fries",
+      "description": "Crispy golden fries.",
+      "price": 3.99,
+      "imageURL": "https://picsum.photos/300/200?random=9",
+      "calories": 380,
+      "protein": 4,
+      "carbs": 50
+    },
+    {
+      "id": 10,
+      "name": "Vanilla Ice Cream",
+      "description": "Creamy vanilla ice cream.",
+      "price": 2.99,
+      "imageURL": "https://picsum.photos/300/200?random=10",
+      "calories": 220,
+      "protein": 4,
+      "carbs": 25
+    },
+    {
+      "id": 11,
+      "name": "Beef Steak",
+      "description": "Grilled beef steak.",
+      "price": 18.99,
+      "imageURL": "https://picsum.photos/300/200?random=11",
+      "calories": 750,
+      "protein": 55,
+      "carbs": 10
+    },
+    {
+      "id": 12,
+      "name": "Shrimp Pasta",
+      "description": "Pasta with shrimp and garlic sauce.",
+      "price": 13.49,
+      "imageURL": "https://picsum.photos/300/200?random=12",
+      "calories": 620,
+      "protein": 32,
+      "carbs": 70
+    },
+    {
+      "id": 13,
+      "name": "Tacos",
+      "description": "Mexican beef tacos.",
+      "price": 6.49,
+      "imageURL": "https://picsum.photos/300/200?random=13",
+      "calories": 400,
+      "protein": 22,
+      "carbs": 35
+    },
+    {
+      "id": 14,
+      "name": "Cheeseburger",
+      "description": "Burger with melted cheese.",
+      "price": 9.49,
+      "imageURL": "https://picsum.photos/300/200?random=14",
+      "calories": 700,
+      "protein": 38,
+      "carbs": 48
+    },
+    {
+      "id": 15,
+      "name": "Fruit Bowl",
+      "description": "Fresh mixed fruits bowl.",
+      "price": 5.99,
+      "imageURL": "https://picsum.photos/300/200?random=15",
+      "calories": 180,
+      "protein": 3,
+      "carbs": 40
+    }
+  ]
+}
